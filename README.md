@@ -14,3 +14,22 @@
 - **Coins & Hazard (`Assets/EdBytes/PracticeCoin.cs`, `Assets/EdBytes/PracticeHazard.cs`):** Coins increment `PracticeCoin.count` once and are destroyed; the hazard respawns the player to `spawn` (ignored after winning).
 - **Scene Setup (`Assets/Editor/BuildPracticeScene.cs`):** Generates `Assets/Practice.unity` and registers it in `EditorBuildSettings`.
 - **Automated Verification (`Assets/Tests/Milestone5PlayModeTests.cs`):** Unity PlayMode test verifying coin collection, hazard respawn, goal win, movement stop, repeated-trigger protection, replay reset, and second run completion.
+## Gameplay Demo Video
+
+**Watch the Milestone 5 gameplay demonstration:**
+
+[Watch Demo Video] https://drive.google.com/file/d/15PRFZ5FnP9lkuGfkcSKssV9GW-zylpWK/view?usp=drivesdk
+
+### Demonstrated Features
+- Player reaches the finish point.
+- Win message appears when the goal is reached.
+- Player movement stops after winning.
+- Play Again button restarts the scene.
+- Second gameplay run works successfully.
+
+### Technologies Used
+- Unity 6
+- C#
+- Unity 2D Physics
+- Box Collider 2D
+- Rigidbody 2D
